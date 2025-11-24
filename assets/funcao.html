@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funções</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="conteiner">
+        <header class="item">
+            <h1>FUNÇÕES</h1>
+        </header>
+
+        <main class="item">
+            <h2>O que é uma Função?</h2>
+            <p class="junto">Pense em uma função como uma <strong>"receita"</strong> ou um
+                <strong>"mini-programa"</strong>
+                que você define uma vez e pode usar (chamar) quantas vezes quiser.
+            </p>
+            <p class="junto">Se você tem um bloco de código que faz algo específico (como calcular uma média, ou dar uma
+                saudação) e você precisa fazer isso em vários lugares, você não quer copiar e colar.</p>
+
+            <p class="junto">Você coloca esse código dentro de uma função.</p>
+            <p>Isso segue o princípio "DRY" (Don't Repeat Yourself - Não se Repita).</p>
+            <h2>1. Definindo e Chamando uma Função (Sem entrada, sem saída)</h2>
+            <p>Usamos a palavra-chave <code>def</code> (de <em>define</em>) para criar uma função.</p>
+            <p># 1. Definindo a função (A receita)</p>
+            <p>
+                # Este código NÃO é executado ainda
+                def dar_saudacao():
+            </p>
+            <pre><code></code>
+                    print("--------------------")
+                    print("Bem-vindo ao programa!")
+                    print("--------------------")
+                    </code></pre>
+            <p># 2. Chamando a função (Executando a receita)</p>
+            <p># Agora sim, o código dentro da função é executado dar_saudacao()
+            </p>
+            <pre><code></code>
+                print("Vamos começar...")
+            
+                # Podemos chamar de novo!
+
+                dar_saudacao()
+                    </code></pre>
+            <p><strong>Saída:</strong></p>
+            <pre><code>
+                --------------------
+                Bem-vindo ao programa!
+                --------------------
+                Vamos começar...
+                --------------------
+                Bem-vindo ao programa!
+                --------------------
+                    </code></pre>
+            <h2>2. Parâmetros </h2>
+            <p>E se quisermos que a saudação mude?</p>
+            <p>Podemos passar dados (chamados <strong>parâmetros</strong> ou <strong>argumentos</strong>) para
+                dentro da
+                função.
+            </p>
+            <pre><code>
+                <p># 'nome' é um parâmetro</p>
+                def saudacao_personalizada(nome):
+                    print(f"Olá, {nome}! Tudo bem?")
+            
+                <p># Chamamos a função passando o "argumento"</p>
+                saudacao_personalizada("Ana")
+                saudacao_personalizada("Carlos")
+                    </code></pre>
+            <p><strong>Saída:</strong></p>
+            <pre><code>
+                Olá, Ana! Tudo bem?
+                Olá, Carlos! Tudo bem?
+                    </code></pre>
+            <h2>3. Retorno</h2>
+            <p>Às vezes, a função não deve <em>imprimir</em> algo, mas sim <em>calcular</em> e nos devolver o
+                resultado.</p>
+            <p>Para isso, usamos a palavra-chave <code>return</code>.</p>
+            <pre><code>
+                <p># Esta função calcula a área de um quadrado</p>
+                def calcular_area(lado):
+                    area = lado * lado
+                    return area  # Devolve o valor de 'area'
+            
+                <p># 1. Chamamos a função e guardamos o resultado em uma variável</p>
+                area_da_sala = calcular_area(5)
+                area_do_quarto = calcular_area(4)
+            
+                print(f"A área da sala é: {area_da_sala}")
+                print(f"A área do quarto é: {area_do_quarto}")
+                print(f"Total: {area_da_sala + area_do_quarto}")
+                    </code></pre>
+            <p><strong>Saída:</strong></p>
+            <pre><code>
+                A área da sala é: 25
+                A área do quarto é: 16
+                Total: 41
+                    </code></pre>
+            <p>Quando o <code>return</code> é atingido, a função para e envia o valor de volta.</p>
+        </main>
+
+        <footer class="item">
+            <h2><a href="./lacos.html">VOLTAR</a></h2>
+        </footer>
+    </div>
+</body>
+
+</html>

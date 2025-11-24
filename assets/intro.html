@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="conteiner">
+        <header class="item">
+            <h1>Introdução ao Python</h1>
+        </header>
+
+        <main class="item">
+            <p>O Python é uma das linguagens de programação mais populares e versáteis do mundo. Criada por Guido van Rossum
+                e lançada em 1991, seu principal objetivo era enfatizar a legibilidade do código e a produtividade do
+                programador.</p>
+            <h2>Por que Python é tão popular?</h2>
+            <p class="junto">- Sintaxe Clara e Simples: O Python é conhecido por sua sintaxe limpa e legível, que se
+                assemelha muito ao inglês, tornando-o ideal para iniciantes.</p>
+            <p class="junto">- Versatilidade (Multipropósito): É usada em uma vasta gama de domínios, como:</p>
+            <p class="junto">- Desenvolvimento Web: Com frameworks como Django e Flask.</p>
+            <p class="junto">- Análise de Dados e Ciência de Dados: Com bibliotecas poderosas como Pandas, NumPy e
+                Matplotlib.</p>
+            <p class="junto">- Inteligência Artificial (IA) e Machine Learning (ML): Lidera o campo com frameworks como
+                TensorFlow, PyTorch e Scikit-learn.</p>
+            <p class="junto">- Automação de Tarefas: Criação de scripts para automatizar processos repetitivos (DevOps).</p>
+            <p class="junto">- Desenvolvimento de Software: Criação de aplicativos de desktop.</p>
+            <p class="junto">- Grande Comunidade e Ecossistema: Possui uma comunidade global enorme e um repositório vasto
+                de módulos e bibliotecas prontas para uso (o PyPI - Python Package Index), o que acelera o desenvolvimento.
+            </p>
+            <h2>🛠️ Instalação das Ferramentas Essenciais</h2>
+            <p>Para começar a programar em Python, você precisará de duas coisas principais:</p>
+            <p class="junto">1. O Interpretador Python: O software que executa seu código.</p>
+            <p>2. Um Editor de Código (IDE ou Text Editor): Onde você escreverá seu código. (O mais recomendado atualmente
+                para iniciantes é o Visual Studio Code - VS Code).</p>
+            <p><strong>Passo 1: Instalação do Python</strong></p>
+            <p>✅ Para Windows</p>
+            <p class="junto">1. Acessar o Site Oficial: Vá para o site oficial do Python: <a
+                    href="https://python.org/downloads/">python.org/downloads/</a></p>
+            <p>2. Baixar o Instalador: Clique no botão de download para a versão mais recente do Python 3.x (ex: Python
+                3.12).</p>
+            <p>3. Executar o Instalador:</p>
+            <p class="junto">⚠️ ATENÇÃO: Muito importante! Na primeira tela do instalador, marque a caixa "Add python.exe to PATH"
+                (Adicionar python.exe ao PATH). Isso permitirá que você execute Python a partir de qualquer lugar no seu
+                terminal.</p>
+            <p >Clique em "Install Now" (Instalar Agora) e siga as instruções.</p>
+            <p>4. Verificar a Instalação: Abra o Prompt de Comando (CMD) ou PowerShell e digite:</p>
+            <p><code>python --version</code></p>
+            <p>Se a versão instalada aparecer (ex: Python 3.12.0), a instalação foi bem-sucedida.</p>
+            <p><strong>🍎 Para macOS</strong></p>
+            <p>O macOS geralmente vem com uma versão mais antiga do Python pré-instalada (Python 2.x ou até 3.x), mas é
+                altamente recomendado instalar a versão mais recente para desenvolvimento.</p>
+            <p>1. Acessar o Site Oficial: Vá para <a href="https://python.org/downloads/">python.org/downloads/</a> e baixe
+                o instalador .pkg para macOS.</p>
+            <p>2. Executar o Instalador: Siga o assistente de instalação padrão. O instalador para Mac já configura o PATH
+                para você.</p>
+            <p>3. Verificar a Instalação: Abra o Terminal e digite:</p>
+            <p><code>python3 --version</code></p>
+            <p>Se a versão aparecer, está pronto. (No macOS, a instalação oficial costuma usar o comando python3).</p>
+            <p><strong>🐧 Para Linux (Ubuntu/Debian)</strong></p>
+            <p>A maioria das distribuições Linux já vem com o Python 3 pré-instalado. Você pode verificar digitando:</p>
+            <p><code>python3 --version</code></p>
+            <p>Se precisar instalar ou garantir a versão mais recente, use o gerenciador de pacotes:</p>
+            <p><code># Atualiza a lista de pacotes<br>sudo apt update</code></p>
+            <p><code># Instala a versão mais recente do Python 3<br>sudo apt install python3</code></p>
+            <p><code># Instala o gerenciador de pacotes PIP (necessário para instalar bibliotecas)<br>sudo apt install python3-pip</code>
+            </p>
+            <p><strong>Passo 2: Instalação do Visual Studio Code (VS Code)</strong></p>
+            <p>O VS Code é um editor de código leve, poderoso e gratuito da Microsoft, com excelente suporte para Python.
+            </p>
+            <p>1. Baixar o VS Code: Vá para o site oficial: <a
+                    href="https://code.visualstudio.com">code.visualstudio.com</a> e baixe o instalador para o seu sistema
+                operacional.</p>
+            <p>2. Instalar o VS Code: Siga o processo de instalação padrão.</p>
+            <p>3. Instalar a Extensão Python:</p>
+            <p>- Abra o VS Code.</p>
+            <p>- Clique no ícone de Extensões (quatro quadrados, geralmente na barra lateral esquerda).</p>
+            <p>- Procure por "Python" (a extensão oficial da Microsoft).</p>
+            <p>- Clique em "Install" (Instalar).</p>
+            <p><strong>Passo 3: Criando seu Primeiro Programa</strong></p>
+            <p>Agora você tem tudo o que precisa! Vamos testar:</p>
+            <p>1. Abrir o VS Code.</p>
+            <p>2. Vá em File > New Text File... (Arquivo > Novo Arquivo de Texto...).</p>
+            <p>3. Digite o seguinte código:</p>
+            <p><code>print("Olá, Mundo! Meu primeiro código Python.")</code></p>
+            <p>4. Vá em File > Save As... (Arquivo > Salvar Como...) e salve o arquivo como
+                <strong>primeiro_programa.py</strong> (a extensão .py é essencial).
+            </p>
+            <p>5. Executar o Código:</p>
+            <p>No VS Code, clique com o botão direito no arquivo aberto e selecione "Run Python File in Terminal" (Executar
+                Arquivo Python no Terminal).</p>
+            <p>A mensagem <strong>"Olá, Mundo! Meu primeiro código Python."</strong> deve aparecer no terminal na parte
+                inferior.</p>
+        </main>
+
+
+        <footer class="item">
+            <strong><a href="./variaveis.html">PRÓXIMO</a></strong>
+            <strong class="proximo"><a href="../index.html">VOLTAR</a></strong>
+        </footer>
+
+
+    </div>
+</body>
+
+</html>

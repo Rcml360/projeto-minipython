@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variáveis e Tipos de Dados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="conteiner">
+        <header class="item">
+            <h1> Variáveis de Tipos de Dados</h1>
+        </header>
+
+        <main class="item">
+            <p>Variáveis, Tipos de Dados e a função print() formam a base de qualquer programa em Python, permitindo que você
+                armazene informações e as exiba para o usuário.</p>
+            <p class="junto">1. Variáveis: Armazenamento Flexível de Informação.</p>
+            <p>Em Python, uma variável é essencialmente um rótulo ou nome que você atribui a um valor. Pense nela como uma caixa
+                nomeada que guarda um dado na memória do computador.</p>
+            <p><strong>📌 Atribuição e Flexibilidade</strong></p>
+            <p>- Atribuição: Você cria uma variável e atribui um valor a ela usando o sinal de igual (=). Ex:</p>
+            <div class="caixa">
+                nome = "Maria" # O rótulo 'nome' aponta para o valor "Maria"<br>
+                idade = 30 # O rótulo 'idade' aponta para o valor 30
+            </div>
+            <p>- Tipagem Dinâmica: Python é uma linguagem de tipagem dinâmica. Isso significa que você não precisa declarar o
+                tipo da variável antes de usá-la. <br>
+                O Python infere o tipo automaticamente com base no valor atribuído. <br> Além disso, uma variável pode receber
+                um novo valor de um tipo diferente no futuro (embora isso não seja uma prática muito comum). Ex:</p>
+            <div class="caixa">
+                x = 10 # 'x' é um inteiro (int)<br>
+                x = "dez" # Agora 'x' é uma string (str) - isto é a tipagem dinâmica
+            </div>
+            <p><strong>✍️ Regras de Nomenclatura</strong></p>
+            <p class="junto">- Devem começar com uma letra (a-z, A-Z) ou um underscore (_).</p>
+            <p class="junto">- Não podem conter espaços.</p>
+            <p class="junto">- São case-sensitive (diferenciam maiúsculas de minúsculas): Nome é diferente de nome.</p>
+            <p>- A convenção em Python (PEP 8) é usar nomes em snake_case (letras minúsculas separadas por underscores).</p>
+            <p>2. Tipos de Dados Primitivos (Built-in Types)</p>
+            <p>Os tipos de dados definem o que o valor armazenado na variável representa e quais operações podem ser
+                realizadas com ele. <br>
+                Os três tipos primitivos mais fundamentais são:</p>
+            <div class="tabela">
+                <table>
+                    <tr>
+                        <th>Tipo de Dado</th>
+                        <th>Nome em Python</th>
+                        <th>Contexto e Descrição</th>
+                        <th>Exemplo</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Inteiro</strong></td>
+                        <td><code>int</code></td>
+                        <td>Números inteiros positivos ou negativos, sem casas decimais. Ideal para contagens.</td>
+                        <td><code>15</code>, <code>-50</code>, <code>0</code></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ponto Flutuante</strong></td>
+                        <td><code>float</code></td>
+                        <td>Números reais, com casas decimais (separadas por ponto). Essenciais para medidas e cálculos
+                            precisos.</td>
+                        <td><code>3.14</code>, <code>1.5</code>, <code>-10.0</code></td>
+                    </tr>
+                    <tr>
+                        <td><strong>String</strong></td>
+                        <td><code>str</code></td>
+                        <td>Sequências de caracteres (texto). Devem ser envolvidas por aspas simples (<code>' '</code>) ou
+                            duplas (<code>" "</code>).</td>
+                        <td><code>"Olá"</code>, <code>'Python é legal'</code>, <code>"123"</code></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Booleano</strong></td>
+                        <td><code>bool</code></td>
+                        <td>Representa apenas dois valores lógicos: <strong>Verdadeiro</strong> (<code>True</code>) ou
+                            <strong>Falso</strong> (<code>False</code>). Fundamental para lógica e estruturas de controle.
+                        </td>
+                        <td><code>True</code>, <code>False</code></td>
+                    </tr>
+                </table>
+            </div>
+            <p><strong>🧐 Verificando o Tipo</strong></p>
+            <p>Você pode usar a função type() para descobrir qual tipo de dado uma variável armazena:</p>
+            <div class="caixa">
+                saldo = 1500.50<br>
+                print(type(saldo))<br>
+                # Saída: &lt;class 'float'&gt;
+            </div>
+            <p>3. A Função print(): Exibindo Resultados</p>
+            <p>A função print() é, provavelmente, a primeira função que todo programador Python aprende. Sua função é exibir
+                dados no console (saída padrão).</p>
+            <p><strong>🗣️ Uso Básico e Saída</strong></p>
+            <p>A sintaxe é simples: você passa o que deseja exibir dentro dos parênteses. Ex:</p>
+            <div class="caixa">
+                # 1. Exibir uma string literal (texto)<br>
+                print("Aprendendo Python")<br><br>
+                # 2. Exibir o valor de uma variável<br>
+                cidade = "São Paulo"<br>
+                print(cidade)<br><br>
+                # 3. Exibir múltiplos valores (separados por vírgula)<br>
+                idade = 25<br>
+                print("Nome:", "Carlos", "Idade:", idade)
+            </div>
+            <p><strong>✨ O Argumento sep (Separator)</strong></p>
+            <p>Quando você passa múltiplos argumentos separados por vírgula para o print(), por padrão, eles são separados por
+                um espaço. <br>
+                Você pode mudar o separador usando o argumento sep:</p>
+            <div class="caixa">
+                # Saída: 2025-01-15 (Separador padrão é o espaço)<br>
+                print(2025, 1, 15)<br><br>
+                # Saída: 2025/1/15 (Separador customizado)<br>
+                print(2025, 1, 15, sep="/")
+            </div>
+            <p><strong>➡️ O Argumento end (End of Line)</strong></p>
+            <p>Por padrão, a função print() insere uma nova linha (\n) após exibir os argumentos. <br> O argumento end permite
+                que você defina o que deve vir ao final da impressão.</p>
+            <div class="caixa">
+                print("Linha 1", end=" -> ")<br>
+                print("Linha 2 está ao lado!")<br><br>
+                # Saída: Linha 1 -> Linha 2 está ao lado!
+            </div>
+            <p>Com o domínio desses três elementos — Variáveis para armazenamento, Tipos de Dados para definição da naturezada
+                informação, <br> e print() para comunicação com o usuário —, você tem a capacidade de escrever programas
+                básicos, mas funcionais, em Python.</p>
+        </main>
+
+        <footer class="item">
+            <strong><a href="./controles.html">PRÓXIMO</a></strong>
+            <strong class="proximo"><a href="../assets/intro.html">VOLTAR</a></strong>
+        </footer>
+    </div>
+
+</body>
+</html>

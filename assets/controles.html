@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estruturas de Controle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="conteiner">
+        <header class="item">
+            <h1>ESTRUTURAS DE CONTROLE</h1>
+        </header>
+
+        <main class="item">
+            <p><strong>🧩 O que são Estruturas de Controle?</strong></p>
+            <p class="junto">Pensa num programa de computador como uma sequência de instruções.</p>
+            <p class="junto">No início, ele faz tudo <em>linha por linha</em>, sem na mesma ordem.</p>
+            <p>Mas… e quando você quer que o computador:</p>
+            <p class="junto">- <em>tome uma decisão</em>?</p>
+            <p class="junto">- <em>verifique uma condição</em>?</p>
+            <p>- <em>siga por caminhos diferentes dependendo da situação</em>?</p>
+            <p>É aí que entram as <strong>estruturas de controle</strong>, começando pelas mais usadas:</p>
+            <p>✔️ <code>if</code>, <code>elif</code>, e <code>else</code></p>
+            <p class="junto">Essas três palavras permitem que o programa <strong>escolha</strong> o que fazer.</p>
+            <p>Você mesmo usa esse tipo de pensamento no dia a dia, por exemplo:</p>
+            <p class="junto">Se estiver chovendo, levo guarda-chuva.</p>
+            <p class="junto">Senão, se estiver só nublado, levo uma capa.</p>
+            <p>Senão, vou sem nada mesmo.</p>
+            <p>Em Python, isso fica assim:</p>
+            
+            <div class="caixa">
+                <code>if chuva:
+                pegar_guarda_chuva()
+                elif nublado:
+                pegar_capa()
+                else:
+                sair_sem_nada()</code>
+            </div>
+
+            <p>Claro que isso é só uma ideia — mas mostra como o computador “pensa”.</p>
+            <p><strong>🧠 Como o Python decide?</strong></p>
+            <p class="junto">O Python usa valores <strong>True</strong> (verdadeiro) e <strong>False</strong> (falso).</p>
+            <p>Sem que você faz uma comparação, o resultado é um desses valores.</p>
+            <p>Exemplos:</p>
+            <div class="caixa">
+                <code>10 > 5   # True
+                3 == 7   # False
+                "oi" == "oi"  # True</code>
+            </div>
+            <p class="junto">Esses resultados são o que o <code>if</code> usa para decidir qual bloco executar.</p>
+            <p>📌 Exemplo:</p>
+            <p>Imagine que você está pedindo pizza e quer testar se tem dinheiro suficiente.</p>
+            <div class="caixa">
+                <code>co_pizza = 30
+                meu_dinheiro = 25
+            
+                if meu_dinheiro >= co_pizza:
+                print("Posso comprar a pizza!")
+                else:
+                print("Vou ter que pedir algo mais barato...")</code>
+            </div>
+            <p>O computador vai comparar:</p>
+            <p>25 >= 30?</p>
+            <p class="junto">Isso é falso, então ele cai no <code>else</code>.</p>
+            <p>📌 Exemplo com <code>elif</code> (quando há mais opções):</p>
+            <p>Imagine que você quer classificar a temperatura:</p>
+            <div class="caixa">
+                <code>temperatura = 32
+            
+                if temperatura >= 35:
+                print("Muito quente!")
+                elif temperatura >= 25:
+                print("Clima agradável.")
+                else:
+                print("Está frio.")</code>
+            </div>
+            <p>O Python vai testar <strong>de cima pra baixo</strong>, e parar quando encontrar uma condição verdadeira.</p>
+            <p><strong>🧱 Estrutura do código</strong></p>
+            <p>O formato sem é assim:</p>
+            <div class="caixa">
+                <code>if condição:
+                # bloco de código
+                elif outra_condição:
+                # outro bloco
+                else:
+                # outro bloco</code>
+            </div>
+            <p>Observe dois detalhes importantes:</p>
+            <p class="junto">1. <strong>Os dois pontos (:)</strong> — obrigatórios em if, elif e else.</p>
+            <p>2. <strong>Indentação</strong> — o código dentro do bloco deve ter espaço/tab.</p>
+            <p>Exemplo:</p>
+            <div class="caixa">
+                <code>if x > 10:
+                print("maior que 10")  # dentro do bloco
+                print("fim")               # fora do bloco</code>
+            </div>
+            <p>Indentação é como “abrir um parágrafo” para mostrar o que pertence ao if.</p>
+        </main>
+
+        <footer class="item">
+            <strong><a href="./lacos.html">PRÓXIMO</a></strong>
+            <strong class="proximo"><a href="../assets/variaveis.html">VOLTAR</a></strong>
+        </footer>
+    </div>
+</body>
+
+</html>
